@@ -1,0 +1,4 @@
+streamlit>=1.44,<2
+pikepdf
+pypdfium2
+Pillow
